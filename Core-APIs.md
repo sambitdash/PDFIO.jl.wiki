@@ -6,7 +6,7 @@ I am now kind of finalizing the v1 of the APIs for the PDF library or the core o
 
 However, next steps to extend the library requires specific domain where it will be used. For example, in the text extraction itself here are some standard challenges:
 
-* PDF text do not have reading order of character appearance. So text may appear as "aliuJ" with each character location in such a way printed such that the visual output is "Julia".
+* PDF texts do not have reading order aligned to character appearance. So text may appear as "aliuJ" with each character location in such a way printed such that the visual output is "Julia".
 * Text and graphics directives can be interspersed. So you may get 5 different text objects as each character.
 * Since, fonts can be sub-setted "Julia" may be printed as (uvwxy) with gyph code of embedded font-51. One needs to query these judiciously with several logical smart reasoning to get the actual text.
 * Every such reasoning is subjective to the needs and interpretation of the developer/user and can be challenged with an alternate viewpoint. Hence, it's important to keep the low level APIs simple and minimal such that any advanced development can be carried out on top of the minimal API set.
