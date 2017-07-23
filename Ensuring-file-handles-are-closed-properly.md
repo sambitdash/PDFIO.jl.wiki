@@ -20,3 +20,5 @@ All IOStream operations of the files need to be opened with `util_open()` and cl
 4. `util_open()` and `util_close()` will print the file that's being opened or closed respectively. 
 
 To use ensure that you include the file in the testcase file [[runtests.jl|https://github.com/sambitdash/PDFIO.jl/blob/master/test/runtests.jl]]
+
+Note: Thanks to @tkelman for finding out the temporary files were not getting cleaned up.
